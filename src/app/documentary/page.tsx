@@ -3,7 +3,7 @@ import Link from "next/link";
 import { ViewTransition } from "react";
 import { BrandLockup } from "@/components/BrandLogo";
 import { SitePhoto } from "@/components/SitePhoto";
-import { placeholders } from "@/lib/copy";
+import { documentaryVideo, placeholders } from "@/lib/copy";
 import { documentaryStill } from "@/lib/media";
 
 export const metadata: Metadata = {
@@ -25,7 +25,7 @@ export default function DocumentaryPage() {
         share="documentary-morph"
         default="none"
       >
-        <div className="relative min-h-[45svh] overflow-hidden lg:min-h-dvh">
+        <div className="relative flex min-h-[45svh] items-center justify-center overflow-hidden p-5 sm:p-10 lg:min-h-dvh">
           <SitePhoto
             photo={documentaryStill}
             sizes="(min-width: 1024px) 58vw, 100vw"
@@ -33,6 +33,14 @@ export default function DocumentaryPage() {
             className="absolute inset-0 h-full w-full object-cover"
           />
           <div className="absolute inset-0 bg-linear-to-t from-ink/70 via-ink/15 to-transparent lg:bg-linear-to-r lg:from-transparent lg:to-ink/25" />
+          <iframe
+            src={`https://www.youtube-nocookie.com/embed/${documentaryVideo.youtubeId}?rel=0&modestbranding=1`}
+            title={placeholders.documentaryTitle}
+            className="relative aspect-video w-full max-w-5xl border-0 shadow-2xl"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerPolicy="strict-origin-when-cross-origin"
+            allowFullScreen
+          />
         </div>
       </ViewTransition>
 

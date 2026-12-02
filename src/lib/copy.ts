@@ -186,6 +186,11 @@ export const closing = {
   cta: "Start a conversation",
 };
 
+// YouTube video ID of the documentary (the part after `v=` or after `youtu.be/`).
+export const documentaryVideo = {
+  youtubeId: "vTZWqZ33XfE",
+};
+
 export const placeholders = {
   conversationHref: "/conversation",
   documentaryHref: "/documentary",
@@ -194,6 +199,6 @@ export const placeholders = {
     "This is the future entry point for the Digital Host. The conversation space is not live yet. When it opens, you will be able to ask questions and explore whether Hampi Sanctuary is a good fit from here.",
   documentaryTitle: "Watch our short documentary",
   documentaryBody:
-    "The documentary is not available to stream yet. When the film is ready, this page will play it here.",
+    "Press play to watch the full film. It opens right here, so you can return to the site whenever you like.",
   back: "Back to Hampi Sanctuary",
 };
