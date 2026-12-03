@@ -11,7 +11,8 @@
     "audit": "node scripts/audit.mjs",
     "slider-check": "node scripts/slider-check.mjs",
     "menu-check": "node scripts/menu-check.mjs",
-    "sync:content": "node --env-file-if-exists=.env.local scripts/sync-content.mjs"
+    "sync:content": "node --env-file-if-exists=.env.local scripts/sync-content.mjs",
+    "docs:pdf": "node scripts/build-docs.mjs"
   },
   "dependencies": {
     "@sanity/icons": "^3.7.4",

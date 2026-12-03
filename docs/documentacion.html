@@ -1,0 +1,825 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<title>Hampi Sanctuary — Documentación del sitio web</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link
+  href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Jost:wght@400;500;600&family=Newsreader:ital,wght@0,400;0,600;1,400&display=swap"
+  rel="stylesheet"
+/>
+<style>
+  :root {
+    --paper: #f2f1e8;
+    --mist: #e2e0d2;
+    --ink: #223026;
+    --ink-soft: #4a5a4c;
+    --accent: #354e3a;
+    --sage: #6a8067;
+    --deep: #26372a;
+    --line: #cfccbd;
+  }
+
+  @page {
+    size: A4;
+    margin: 22mm 20mm 24mm;
+    @bottom-center {
+      content: "Hampi Sanctuary · Documentación del sitio web · " counter(page);
+      font-family: "Jost", sans-serif;
+      font-size: 8pt;
+      letter-spacing: 0.06em;
+      color: #6a8067;
+    }
+  }
+  @page cover {
+    margin: 0;
+    @bottom-center { content: none; }
+  }
+
+  * { box-sizing: border-box; }
+  html { font-size: 10.5pt; }
+  body {
+    margin: 0;
+    font-family: "Newsreader", Georgia, serif;
+    line-height: 1.55;
+    color: var(--ink);
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  /* ---------- cover ---------- */
+  .cover {
+    page: cover;
+    height: 297mm;
+    width: 210mm;
+    background: var(--deep);
+    color: var(--paper);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 30mm 24mm 24mm;
+    break-after: page;
+  }
+  .cover img.logo { width: 38mm; height: auto; filter: brightness(0) invert(0.93); }
+  .cover .kicker {
+    font-family: "Jost", sans-serif;
+    font-size: 9.5pt;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: #b9c4b6;
+    margin: 0 0 6mm;
+  }
+  .cover h1 {
+    font-family: "Cormorant Garamond", serif;
+    font-weight: 500;
+    font-size: 44pt;
+    line-height: 1.04;
+    margin: 0 0 8mm;
+    letter-spacing: -0.005em;
+    color: var(--paper);
+  }
+  .cover .lead { font-size: 14pt; color: #d6dccf; max-width: 120mm; margin: 0; }
+  .cover .meta {
+    font-family: "Jost", sans-serif;
+    font-size: 9pt;
+    color: #b9c4b6;
+    letter-spacing: 0.04em;
+    border-top: 1px solid rgb(242 241 232 / 25%);
+    padding-top: 5mm;
+    display: flex;
+    justify-content: space-between;
+  }
+
+  /* ---------- headings ---------- */
+  h1, h2, h3 { font-family: "Cormorant Garamond", serif; font-weight: 600; color: var(--accent); }
+  h2 {
+    font-size: 24pt;
+    line-height: 1.1;
+    margin: 0 0 4mm;
+    padding-top: 2mm;
+    break-after: avoid;
+  }
+  h2 .num {
+    display: block;
+    font-family: "Jost", sans-serif;
+    font-size: 8.5pt;
+    font-weight: 500;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--sage);
+    margin-bottom: 2mm;
+  }
+  h3 { font-size: 15pt; margin: 7mm 0 2mm; break-after: avoid; }
+  h4 {
+    font-family: "Jost", sans-serif;
+    font-size: 9pt;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+    margin: 5mm 0 1.5mm;
+    break-after: avoid;
+  }
+  .chapter { break-before: page; }
+  .chapter.flow-on { break-before: auto; margin-top: 12mm; }
+  p { margin: 0 0 3mm; orphans: 3; widows: 3; }
+  ul, ol { margin: 0 0 3.5mm; padding-left: 5.5mm; }
+  li { margin-bottom: 1.2mm; }
+  strong { font-weight: 600; }
+  a { color: var(--accent); }
+
+  code, pre {
+    font-family: "DejaVu Sans Mono", ui-monospace, Menlo, monospace;
+    font-size: 8.4pt;
+  }
+  code {
+    background: var(--mist);
+    padding: 0.3mm 1.4mm;
+    border-radius: 1mm;
+    color: var(--deep);
+    overflow-wrap: anywhere;
+  }
+  pre {
+    background: var(--deep);
+    color: #e8ecdf;
+    padding: 4mm 5mm;
+    border-radius: 2mm;
+    margin: 0 0 4mm;
+    line-height: 1.5;
+    white-space: pre-wrap;
+    break-inside: avoid;
+  }
+  pre code { background: none; padding: 0; color: inherit; }
+
+  /* ---------- tables ---------- */
+  table { width: 100%; border-collapse: collapse; margin: 0 0 4.5mm; font-size: 9.2pt; }
+  th, td { text-align: left; vertical-align: top; padding: 2mm 2.5mm; border-bottom: 1px solid var(--line); }
+  th {
+    font-family: "Jost", sans-serif;
+    font-size: 7.8pt;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+    background: var(--mist);
+    border-bottom: 0;
+  }
+  tr { break-inside: avoid; }
+  td.k { font-family: "Jost", sans-serif; font-weight: 500; white-space: nowrap; }
+
+  /* ---------- callouts ---------- */
+  .note, .warn {
+    border-left: 1mm solid var(--sage);
+    background: #eaeade;
+    padding: 3mm 4mm;
+    margin: 0 0 4mm;
+    border-radius: 0 1.5mm 1.5mm 0;
+    break-inside: avoid;
+  }
+  .warn { border-left-color: #a8573a; background: #f3e4dc; }
+  .note > :last-child, .warn > :last-child { margin-bottom: 0; }
+  .note .t, .warn .t {
+    font-family: "Jost", sans-serif;
+    font-size: 8pt;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    display: block;
+    margin-bottom: 1mm;
+    color: var(--accent);
+  }
+  .warn .t { color: #8a3f26; }
+
+  /* ---------- flow diagram ---------- */
+  .flow { display: flex; align-items: stretch; gap: 0; margin: 4mm 0 6mm; break-inside: avoid; }
+  .flow .step {
+    flex: 1;
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 2mm;
+    padding: 3mm 3mm 3.2mm;
+    font-size: 8.6pt;
+    line-height: 1.35;
+  }
+  .flow .step b {
+    display: block;
+    font-family: "Jost", sans-serif;
+    font-size: 8pt;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 1mm;
+  }
+  .flow .step i { display: block; font-style: normal; color: var(--sage); font-family: "Jost", sans-serif; font-size: 7.6pt; margin-top: 1.2mm; }
+  .flow .arrow { align-self: center; padding: 0 1.2mm; color: var(--sage); font-family: "Jost", sans-serif; font-size: 13pt; }
+  .flow .step.end { background: var(--deep); color: var(--paper); border-color: var(--deep); }
+  .flow .step.end b { color: #cfd9cb; }
+  .flow .step.end i { color: #b9c4b6; }
+
+  /* ---------- screenshots ---------- */
+  .shots { display: flex; gap: 6mm; align-items: flex-start; margin: 3mm 0 5mm; break-inside: avoid; }
+  .shots figure { margin: 0; }
+  .shots img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 1.5mm; }
+  figcaption { font-family: "Jost", sans-serif; font-size: 7.8pt; color: var(--ink-soft); margin-top: 1.5mm; }
+  .map td { padding-top: 1.4mm; padding-bottom: 1.4mm; }
+  .map td.thumb { width: 25mm; padding-right: 3mm; }
+  .map td.thumb img { width: 100%; height: auto; display: block; border: 1px solid var(--line); border-radius: 1mm; }
+
+  /* ---------- TOC ---------- */
+  .toc { list-style: none; padding: 0; counter-reset: toc; margin-top: 6mm; }
+  .toc li {
+    counter-increment: toc;
+    display: flex;
+    gap: 4mm;
+    padding: 2.4mm 0;
+    border-bottom: 1px solid var(--line);
+    font-size: 11.5pt;
+    margin: 0;
+  }
+  .toc li::before {
+    content: counter(toc, decimal-leading-zero);
+    font-family: "Jost", sans-serif;
+    font-size: 9pt;
+    color: var(--sage);
+    width: 8mm;
+    padding-top: 0.6mm;
+  }
+  .toc li span { color: var(--ink-soft); font-size: 9.5pt; margin-left: auto; text-align: right; }
+
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 6mm; }
+  .tree { margin-bottom: 4mm; }
+</style>
+</head>
+<body>
+
+<!-- ================================================= COVER -->
+<section class="cover">
+  <img class="logo" src="../public/logo-lockup-green.png" alt="Hampi Sanctuary" />
+  <div>
+    <p class="kicker">Documentación del proyecto</p>
+    <h1>Hampi Sanctuary<br />sitio web</h1>
+    <p class="lead">Cómo está construido, cómo se edita su contenido y cómo se mantiene en línea.</p>
+  </div>
+  <div class="meta">
+    <span>Versión 1.0 · diciembre de 2026</span>
+    <span>Next.js · Sanity · Vercel</span>
+  </div>
+</section>
+
+<!-- ================================================= INDEX -->
+<section>
+  <h2><span class="num">Contenido</span>Índice</h2>
+  <ol class="toc">
+    <li>Resumen del proyecto <span>Qué es y con qué está hecho</span></li>
+    <li>Cómo funciona <span>De Sanity a la web pública</span></li>
+    <li>Guía para quien edita el sitio <span>Textos, fotos y carrusel</span></li>
+    <li>Mapa de la página <span>Qué sección es cada cosa</span></li>
+    <li>Guía para desarrolladores <span>Código, contenido y comandos</span></li>
+    <li>Configuración externa <span>Sanity, Vercel y dominio</span></li>
+    <li>Solución de problemas <span>Cuando algo no se ve</span></li>
+    <li>Límites y próximos pasos <span>Lo que aún vive en el código</span></li>
+  </ol>
+
+  <h3>Para quién es cada parte</h3>
+  <table>
+    <tr><th style="width: 38%">Si eres…</th><th>Lee</th></tr>
+    <tr><td class="k">Quien edita el contenido</td><td>Capítulos 2, 3 y 7. No necesitas conocimientos técnicos.</td></tr>
+    <tr><td class="k">Quien mantiene el código</td><td>Capítulos 1, 2, 5, 6 y 8.</td></tr>
+    <tr><td class="k">Quien administra las cuentas</td><td>Capítulo 6: Sanity, Vercel, GitHub y dominio.</td></tr>
+  </table>
+</section>
+
+<!-- ================================================= 1 -->
+<section class="chapter">
+  <h2><span class="num">Capítulo 01</span>Resumen del proyecto</h2>
+  <p>
+    Hampi Sanctuary es un sitio web de una sola página, escrito en inglés, que presenta una
+    comunidad de retiro intencional. Cuenta qué es la vida en el santuario, por qué existe, el
+    documental, el día a día, los caminos para participar, las preguntas frecuentes y las personas
+    detrás del proyecto. Además hay dos páginas secundarias: <code>/documentary</code> con el video
+    y <code>/conversation</code>, que por ahora es una página de aviso.
+  </p>
+
+  <div class="shots">
+    <figure style="width: 62%"><img src="img/desktop-hero.jpg" alt="" /><figcaption>Portada en escritorio</figcaption></figure>
+    <figure style="width: 17%"><img src="img/mobile-hero.jpg" alt="" /><figcaption>Portada en móvil</figcaption></figure>
+  </div>
+
+  <h3>Tecnologías</h3>
+  <table>
+    <tr><th style="width: 26%">Pieza</th><th>Para qué sirve</th></tr>
+    <tr><td class="k">Next.js 16</td><td>Framework del sitio. Genera páginas estáticas, es decir, archivos ya construidos que cargan rápido.</td></tr>
+    <tr><td class="k">React 19 y Tailwind 4</td><td>Componentes de la interfaz y estilos.</td></tr>
+    <tr><td class="k">Sanity</td><td>Editor de contenido (el «Studio»). Guarda los textos y las fotos que cambia el cliente. Incluido dentro del mismo sitio en <code>/studio</code>.</td></tr>
+    <tr><td class="k">Vercel</td><td>Aloja el sitio y lo vuelve a construir cada vez que cambia algo.</td></tr>
+    <tr><td class="k">GitHub</td><td>Guarda el código. Cada cambio en la rama <code>main</code> genera un deploy.</td></tr>
+    <tr><td class="k">pnpm 8</td><td>Gestor de paquetes. Versión fijada en <code>package.json</code>.</td></tr>
+  </table>
+
+  <div class="note">
+    <span class="t">Sin servidor ni base de datos propios</span>
+    <p>
+      El sitio es estático: no tiene panel de administración propio ni backend que mantener. El
+      contenido editable vive en Sanity y, cada vez que se publica un cambio, el sitio se
+      reconstruye con él. Es rápido, barato de alojar y difícil de romper.
+    </p>
+  </div>
+</section>
+
+<!-- ================================================= 2 -->
+<section class="chapter">
+  <h2><span class="num">Capítulo 02</span>Cómo funciona</h2>
+  <p>
+    Quien edita nunca toca el código. Cambia un texto o una foto en el Studio, pulsa
+    <strong>Publicar</strong>, y el resto ocurre solo.
+  </p>
+
+  <div class="flow">
+    <div class="step"><b>1 · Editor</b>Cambia texto o foto en <code>/studio</code> y pulsa Publicar.<i>Persona</i></div>
+    <div class="arrow">→</div>
+    <div class="step"><b>2 · Sanity</b>Guarda el cambio y avisa con un webhook.<i>Segundos</i></div>
+    <div class="arrow">→</div>
+    <div class="step"><b>3 · Vercel</b>Recibe el aviso por el Deploy Hook y empieza un build.<i>Segundos</i></div>
+    <div class="arrow">→</div>
+    <div class="step"><b>4 · Build</b>Descarga el contenido de Sanity y construye el sitio.<i>1 a 3 minutos</i></div>
+    <div class="arrow">→</div>
+    <div class="step end"><b>5 · Web</b>El sitio público ya muestra el cambio.<i>Total: 2 a 4 min</i></div>
+  </div>
+
+  <h3>La pieza clave: la sincronización</h3>
+  <p>
+    Antes de cada build se ejecuta <code>scripts/sync-content.mjs</code>. Este script consulta a
+    Sanity y escribe dos archivos dentro del repositorio:
+  </p>
+  <table>
+    <tr><th style="width: 38%">Archivo</th><th>Contenido</th></tr>
+    <tr><td class="k"><code>src/content/site-content.json</code></td><td>Todos los textos del sitio.</td></tr>
+    <tr><td class="k"><code>src/content/site-images.json</code></td><td>Todas las fotos: dirección, tamaño, texto alternativo y punto de enfoque.</td></tr>
+  </table>
+  <p>
+    El código del sitio solo lee esos dos archivos (a través de <code>src/lib/copy.ts</code> y
+    <code>src/lib/media.ts</code>). No hay llamadas a Sanity mientras la gente navega.
+  </p>
+
+  <div class="note">
+    <span class="t">Red de seguridad</span>
+    <p>
+      Los dos archivos están guardados también en Git. Si Sanity no responde durante un build, o si
+      falta algún dato, el script conserva lo que ya estaba guardado y el sitio se construye igual.
+      Un cambio en Sanity puede tardar en verse, pero nunca deja el sitio caído.
+    </p>
+  </div>
+
+  <h3>Reglas de combinación</h3>
+  <ul>
+    <li><strong>Campos sueltos:</strong> si un campo está vacío en Sanity, se usa el valor guardado en Git.</li>
+    <li><strong>Listas:</strong> se reemplazan completas. Si quitas una foto del carrusel, desaparece de verdad.</li>
+    <li><strong>Fotos:</strong> se piden a Sanity ya optimizadas (WebP, máximo 2400 px de lado, calidad 85) para que carguen rápido.</li>
+  </ul>
+</section>
+
+<!-- ================================================= 3 -->
+<section class="chapter">
+  <h2><span class="num">Capítulo 03</span>Guía para quien edita el sitio</h2>
+
+  <h3>Cómo entrar</h3>
+  <ol>
+    <li>Abre la dirección del sitio y añade <code>/studio</code> al final.</li>
+    <li>Inicia sesión con la cuenta de Sanity que fue invitada al proyecto.</li>
+    <li>En el menú de la izquierda verás primero <strong>Cómo usar este editor</strong> y debajo las secciones.</li>
+  </ol>
+
+  <h3>El menú sigue el orden de la página</h3>
+  <p>
+    Cada entrada del menú es una sección de la página, de arriba hacia abajo. Dentro de cada una
+    están juntos su texto y sus fotos, así que no hay que buscar en carpetas distintas.
+  </p>
+  <table>
+    <tr><th style="width: 36%">En el menú</th><th>Qué puedes cambiar</th></tr>
+    <tr><td class="k">1 · Inicio (portada)</td><td>Título, texto de entrada y el carrusel de fotos.</td></tr>
+    <tr><td class="k">2 · Vida diaria</td><td>Título, párrafos y una foto.</td></tr>
+    <tr><td class="k">3 · Por qué Hampi</td><td>Título, párrafos y una foto.</td></tr>
+    <tr><td class="k">4 · Documental</td><td>Textos, botón, foto y el enlace del video de YouTube.</td></tr>
+    <tr><td class="k">5 · El día a día</td><td>Título y las 6 tarjetas, cada una con título, texto y foto.</td></tr>
+    <tr><td class="k">6 · Caminos</td><td>Los 3 caminos (texto y foto) y el bloque de medicina de plantas.</td></tr>
+    <tr><td class="k">7 · Preguntas frecuentes</td><td>Preguntas y respuestas. Aquí sí se pueden añadir y quitar.</td></tr>
+    <tr><td class="k">8 · Las personas</td><td>Foto y los dos perfiles.</td></tr>
+    <tr><td class="k">9 · Cierre</td><td>Título, texto y botón final.</td></tr>
+    <tr><td class="k">Ajustes del sitio</td><td>Nombre, descripción para buscadores y menú de navegación.</td></tr>
+    <tr><td class="k">Ajustes de páginas</td><td>Textos de las páginas de aviso (<code>/documentary</code> y <code>/conversation</code>).</td></tr>
+  </table>
+
+  <h3>Cambiar un texto</h3>
+  <ol>
+    <li>Elige la sección en el menú.</li>
+    <li>Escribe el cambio en el campo.</li>
+    <li>Pulsa <strong>Publicar</strong>, abajo a la derecha.</li>
+    <li>Espera dos a cuatro minutos y recarga la página.</li>
+  </ol>
+
+  <div class="warn">
+    <span class="t">Importante</span>
+    <p>
+      Hasta que pulses <strong>Publicar</strong>, el cambio es un borrador y nadie lo ve en el sitio.
+      Es lo que permite revisar con calma antes de que salga.
+    </p>
+  </div>
+
+  <h3>Cambiar una foto</h3>
+  <ol>
+    <li>En la foto, abre el menú de los tres puntos y sube otra imagen.</li>
+    <li>Mueve el círculo de enfoque a la parte importante. El sitio recorta las fotos según la pantalla y este punto evita cortar lo que importa.</li>
+    <li>Escribe en el campo de descripción qué se ve en la foto, en inglés y con al menos 8 caracteres. Sirve para accesibilidad y para buscadores.</li>
+    <li>Publica.</li>
+  </ol>
+
+  <h3>El carrusel de la portada</h3>
+  <p>
+    En <strong>1 · Inicio</strong> las fotos forman una lista que se puede reordenar. La primera es
+    la que abre la página y la que se usa al compartir el sitio.
+  </p>
+  <ul>
+    <li><strong>Agregar:</strong> botón de añadir al final de la lista.</li>
+    <li><strong>Quitar:</strong> menú de la foto y eliminar.</li>
+    <li><strong>Reordenar:</strong> arrastrando cada foto.</li>
+    <li><strong>Límites:</strong> mínimo 3 fotos, máximo 24.</li>
+  </ul>
+
+  <h3>Fotos y listas con cantidad fija</h3>
+  <p>
+    Las demás fotos son de reemplazo: se cambia la imagen, pero no se añaden ni se quitan, porque el
+    diseño espera un número exacto. Lo mismo vale para las 6 tarjetas de «El día a día», los 3
+    caminos, los 2 perfiles y los 6 enlaces del menú. Las preguntas frecuentes sí son libres.
+  </p>
+
+  <h3>Si te equivocas</h3>
+  <p>
+    Abre el historial con el icono del reloj de la barra superior y vuelve a una versión anterior.
+    El sitio no cambia hasta que vuelvas a publicar.
+  </p>
+
+  <h3>Cómo dar acceso a otra persona</h3>
+  <p>
+    En sanity.io, entra al proyecto y abre <strong>Members</strong> para invitar por correo. En el
+    plan gratuito de Sanity solo existen los roles Administrator y Viewer, por lo que quien edita
+    necesita ser Administrator.
+  </p>
+</section>
+
+<!-- ================================================= 4 -->
+<section class="chapter">
+  <h2><span class="num">Capítulo 04</span>Mapa de la página</h2>
+  <p>
+    Cada sección de la web, de arriba hacia abajo, con su entrada en el Studio y el archivo de
+    código que la dibuja. La barra de navegación (<code>SiteNav.tsx</code>, <code>MobileMenu.tsx</code>)
+    se edita en <em>Ajustes del sitio</em>, y el orden de las secciones lo define
+    <code>src/app/page.tsx</code>.
+  </p>
+
+  <table class="map">
+    <tr><th>Vista</th><th>Sección</th></tr>
+    <tr>
+      <td class="thumb"><img src="img/desktop-hero.jpg" alt="" /></td>
+      <td><strong>Inicio</strong> · ancla <code>#top</code><br />Studio: <em>1 · Inicio</em><br /><code>Hero.tsx</code>, <code>HeroSlideshow.tsx</code>. Carrusel con movimiento suave.</td>
+    </tr>
+    <tr>
+      <td class="thumb"><img src="img/section-life.jpg" alt="" /></td>
+      <td><strong>Life</strong> · <code>#life</code><br />Studio: <em>2 · Vida diaria</em><br /><code>LifeSection.tsx</code></td>
+    </tr>
+    <tr>
+      <td class="thumb"><img src="img/section-why.jpg" alt="" /></td>
+      <td><strong>Why</strong> · <code>#why</code><br />Studio: <em>3 · Por qué Hampi</em><br /><code>WhySection.tsx</code></td>
+    </tr>
+    <tr>
+      <td class="thumb"><img src="img/section-documentary.jpg" alt="" /></td>
+      <td><strong>Documentary</strong> · <code>#documentary</code><br />Studio: <em>4 · Documental</em><br /><code>DocumentarySection.tsx</code>. El botón lleva a <code>/documentary</code>, donde se reproduce el video.</td>
+    </tr>
+    <tr>
+      <td class="thumb"><img src="img/section-everyday.jpg" alt="" /></td>
+      <td><strong>Everyday</strong> · <code>#everyday</code><br />Studio: <em>5 · El día a día</em><br /><code>EverydaySection.tsx</code>, <code>EverydayCards.tsx</code>, <code>EverydayMobileCarousel.tsx</code>. Seis tarjetas que abren una ventana con detalle.</td>
+    </tr>
+    <tr>
+      <td class="thumb"><img src="img/section-pathways.jpg" alt="" /></td>
+      <td><strong>Pathways</strong> · <code>#pathways</code><br />Studio: <em>6 · Caminos</em><br /><code>PathwaysSection.tsx</code>, <code>PathwayOffers.tsx</code>. Pestañas con tres caminos y el bloque de medicina de plantas.</td>
+    </tr>
+    <tr>
+      <td class="thumb"><img src="img/section-faq.jpg" alt="" /></td>
+      <td><strong>FAQ</strong> · <code>#faq</code><br />Studio: <em>7 · Preguntas frecuentes</em><br /><code>FaqSection.tsx</code>. Las mismas preguntas se envían a Google como datos estructurados.</td>
+    </tr>
+    <tr>
+      <td class="thumb"><img src="img/section-people.jpg" alt="" /></td>
+      <td><strong>People</strong> · <code>#people</code><br />Studio: <em>8 · Las personas</em><br /><code>PeopleSection.tsx</code></td>
+    </tr>
+    <tr>
+      <td class="thumb"><img src="img/section-invitation.jpg" alt="" /></td>
+      <td><strong>Cierre</strong> · <code>#invitation</code><br />Studio: <em>9 · Cierre</em><br /><code>ClosingSection.tsx</code>, luego <code>SiteFooter.tsx</code>.</td>
+    </tr>
+  </table>
+
+</section>
+
+<!-- ================================================= 5 -->
+<section class="chapter">
+  <h2><span class="num">Capítulo 05</span>Guía para desarrolladores</h2>
+
+  <h3>Puesta en marcha</h3>
+  <pre><code>git clone git@github.com:pietrotor/hampi-sanctuary.git
+cd hampi-sanctuary
+pnpm install
+cp .env.example .env.local   # opcional: los valores públicos ya tienen defaults
+pnpm dev                     # http://localhost:3000  ·  Studio en /studio</code></pre>
+  <p>Requiere Node 22 o superior y pnpm 8.15.4.</p>
+
+  <div class="note">
+    <span class="t">Next.js 16</span>
+    <p>
+      Esta versión tiene cambios respecto a lo habitual (por ejemplo, <code>revalidateTag</code>
+      pide dos argumentos). Antes de escribir código, consulta la documentación incluida en
+      <code>node_modules/next/dist/docs/</code>, como indica <code>AGENTS.md</code>.
+    </p>
+  </div>
+
+  <h3>Comandos</h3>
+  <table>
+    <tr><th style="width: 34%">Comando</th><th>Qué hace</th></tr>
+    <tr><td class="k"><code>pnpm dev</code></td><td>Servidor de desarrollo.</td></tr>
+    <tr><td class="k"><code>pnpm build</code></td><td>Sincroniza el contenido de Sanity y construye el sitio con webpack.</td></tr>
+    <tr><td class="k"><code>pnpm start</code></td><td>Sirve el build ya hecho.</td></tr>
+    <tr><td class="k"><code>pnpm sync:content</code></td><td>Solo la sincronización con Sanity, sin construir.</td></tr>
+    <tr><td class="k"><code>pnpm lint</code></td><td>ESLint.</td></tr>
+    <tr><td class="k"><code>pnpm docs:pdf</code></td><td>Regenera este PDF. Con <code>--shots</code> al final refresca antes las capturas desde un sitio en marcha.</td></tr>
+  </table>
+
+  <h3>Variables de entorno</h3>
+  <table>
+    <tr><th style="width: 38%">Variable</th><th>Uso</th></tr>
+    <tr><td class="k"><code>NEXT_PUBLIC_SITE_URL</code></td><td>Dirección pública con <code>https://</code>. Alimenta SEO, sitemap y datos estructurados. Si falta, se usa la URL de Vercel.</td></tr>
+    <tr><td class="k"><code>NEXT_PUBLIC_SANITY_PROJECT_ID</code></td><td>Proyecto de Sanity. Por defecto <code>osagmjbj</code>.</td></tr>
+    <tr><td class="k"><code>NEXT_PUBLIC_SANITY_DATASET</code></td><td>Dataset. Por defecto <code>production</code>.</td></tr>
+  </table>
+  <div class="warn">
+    <span class="t">Secretos</span>
+    <p>
+      El sitio no necesita ningún token para funcionar: el dataset es público y solo se lee.
+      <code>.env.local</code> está ignorado por Git. Nunca subas tokens de Sanity ni la URL del
+      Deploy Hook de Vercel; quien tenga esa URL puede lanzar deploys.
+    </p>
+  </div>
+
+  <h3>Estructura del repositorio</h3>
+<pre><code>src/
+  app/                páginas (App Router)
+    page.tsx          la página única; ordena las secciones
+    documentary/      video del documental
+    conversation/     página de aviso
+    studio/           Sanity Studio embebido
+    layout.tsx        fuentes, metadatos y SEO globales
+    robots.ts  sitemap.ts  manifest.ts  icon.tsx
+  components/         una pieza por sección y componentes comunes
+  content/            JSON generado por la sincronización (versionado)
+  lib/
+    copy.ts           lee site-content.json y lo exporta por sección
+    media.ts          lee site-images.json y arma las fotos
+    seo.ts            dirección pública del sitio
+  sanity/
+    schemaTypes/      campos y secciones del Studio
+    HelpPane.tsx      pantalla «Cómo usar este editor»
+    env.ts            proyecto y dataset
+sanity.config.ts      menú y reglas del Studio
+scripts/              sincronización, auditorías y utilidades
+public/               logos y fotos locales
+docs/                 esta documentación</code></pre>
+
+  <h3>El contenido en detalle</h3>
+  <h4>Del Studio al código</h4>
+  <p>
+    Cada sección es un <em>documento único</em> de Sanity cuyo identificador es igual a su tipo (por
+    ejemplo <code>sectionHero</code>). Son 11 documentos: 9 secciones y 2 de ajustes. El script de
+    sincronización los trae con una sola consulta y los reparte en los dos JSON.
+  </p>
+  <table>
+    <tr><th style="width: 30%">Documento</th><th>Alimenta</th></tr>
+    <tr><td class="k"><code>sectionHero</code></td><td><code>hero</code> y el carrusel <code>hero[]</code> de fotos.</td></tr>
+    <tr><td class="k"><code>sectionLife</code>, <code>sectionWhy</code></td><td><code>life</code>, <code>why</code> y sus fotos.</td></tr>
+    <tr><td class="k"><code>sectionDocumentary</code></td><td><code>documentary</code>, <code>documentaryVideo.youtubeId</code> y la foto.</td></tr>
+    <tr><td class="k"><code>sectionEveryday</code></td><td><code>everyday.categories[6]</code> con su foto.</td></tr>
+    <tr><td class="k"><code>sectionPathways</code></td><td><code>pathways.items[3]</code>, <code>plantMedicine</code> y fotos.</td></tr>
+    <tr><td class="k"><code>sectionFaq</code></td><td><code>faq.items[]</code>.</td></tr>
+    <tr><td class="k"><code>sectionPeople</code></td><td><code>people.profiles[2]</code> y la foto.</td></tr>
+    <tr><td class="k"><code>sectionClosing</code></td><td><code>closing</code>.</td></tr>
+    <tr><td class="k"><code>settingsSite</code></td><td><code>site</code> y <code>nav[6]</code>.</td></tr>
+    <tr><td class="k"><code>settingsPages</code></td><td><code>placeholders</code> (páginas de aviso).</td></tr>
+  </table>
+
+  <h4>Fotos</h4>
+  <p>
+    Cada foto del Studio es un objeto <code>sitePhoto</code> con imagen, texto alternativo
+    (obligatorio, en inglés) y un punto de enfoque. La sincronización lo convierte en una dirección
+    de la CDN de Sanity con ancho máximo, formato WebP y calidad 85, e incorpora el recorte y el
+    enfoque elegidos (<code>object-position</code>). El dominio <code>cdn.sanity.io</code> está
+    autorizado en <code>next.config.ts</code>, y <code>next/image</code> sirve después cada foto en
+    el tamaño que necesita cada pantalla.
+  </p>
+  <p>
+    Las versiones originales de las fotos siguen en el repositorio: <code>public/photos</code>
+    (masters web generados con <code>scripts/enhance_photos.py</code>: recorte, restauración y
+    retoque suave) y <code>assets/client-photos</code> (originales del cliente). El sitio ya no las
+    usa directamente; sirven como archivo y como respaldo.
+  </p>
+
+  <h4>Añadir o cambiar un campo</h4>
+  <ol>
+    <li>Edita el campo en <code>src/sanity/schemaTypes/sections.ts</code>.</li>
+    <li>Si es contenido nuevo, mapea el campo en <code>scripts/sync-content.mjs</code> (<code>syncText</code> o <code>syncImages</code>).</li>
+    <li>Añade el valor inicial en <code>src/content/site-content.json</code> para que tenga respaldo.</li>
+    <li>Úsalo desde el componente a través de <code>src/lib/copy.ts</code>.</li>
+    <li>Comprueba con <code>npx sanity schema validate</code> y <code>pnpm build</code>.</li>
+  </ol>
+
+  <h4>El Studio embebido</h4>
+  <p>
+    <code>sanity.config.ts</code> define el menú, el orden y las restricciones: los documentos son
+    únicos, no se pueden borrar, duplicar ni despublicar, y no se ofrece crear otros nuevos. La
+    ruta <code>/studio</code> es una página estática que carga el Studio como componente de
+    cliente. Se usa Sanity 5, porque la versión 6 exige React 19.3.
+  </p>
+
+  <h3>SEO y datos para buscadores</h3>
+  <ul>
+    <li><code>layout.tsx</code> define título, descripción, Open Graph y Twitter. Las imágenes de compartir son <code>opengraph-image.jpg</code> y <code>twitter-image.jpg</code>.</li>
+    <li><code>page.tsx</code> añade datos estructurados JSON-LD: sitio, organización, dos personas y preguntas frecuentes.</li>
+    <li><code>sitemap.ts</code> lista la portada con todas sus fotos; <code>robots.ts</code> bloquea <code>/studio</code>, <code>/documentary</code> y <code>/conversation</code>.</li>
+    <li>Las páginas secundarias llevan <code>noindex</code>.</li>
+  </ul>
+
+  <h3>Diseño</h3>
+  <table>
+    <tr><th style="width: 30%">Elemento</th><th>Valor</th></tr>
+    <tr><td class="k">Títulos</td><td>Cormorant Garamond, ligera, como el logotipo.</td></tr>
+    <tr><td class="k">Texto</td><td>Newsreader, una serif pensada para lectura larga.</td></tr>
+    <tr><td class="k">Interfaz</td><td>Jost, con espaciado ancho.</td></tr>
+    <tr><td class="k">Colores</td><td>papel <code>#f2f1e8</code>, tinta <code>#223026</code>, acento <code>#354e3a</code>, salvia <code>#6a8067</code>, verde profundo <code>#26372a</code>. Salen de los logos del cliente y están en <code>globals.css</code>.</td></tr>
+    <tr><td class="k">Movimiento</td><td><code>RevealMotion.tsx</code> y el carrusel de la portada; se respeta la preferencia de movimiento reducido.</td></tr>
+  </table>
+
+  <h3>Seguridad</h3>
+  <p>
+    <code>next.config.ts</code> envía cabeceras de seguridad en todas las rutas: política de
+    referrer, <code>nosniff</code>, <code>X-Frame-Options: DENY</code> y permisos de cámara,
+    micrófono y ubicación desactivados. El video de YouTube usa el dominio sin cookies
+    (<code>youtube-nocookie.com</code>).
+  </p>
+
+  <h3>Scripts de verificación</h3>
+  <p>
+    En <code>scripts/</code> hay utilidades con Playwright para revisar el sitio en marcha
+    (<code>node scripts/&lt;nombre&gt;.mjs [url]</code>):
+  </p>
+  <table>
+    <tr><th style="width: 34%">Script</th><th>Comprueba</th></tr>
+    <tr><td class="k"><code>shoot.mjs</code></td><td>Capturas de cada sección en móvil y escritorio.</td></tr>
+    <tr><td class="k"><code>audit.mjs</code></td><td>Contenido que quedó invisible por animaciones y accesibilidad básica.</td></tr>
+    <tr><td class="k"><code>contrast-check.mjs</code></td><td>Contraste real de la etiqueta del documental.</td></tr>
+    <tr><td class="k"><code>image-weight.mjs</code>, <code>image-scale.mjs</code></td><td>Peso y tamaño con que se pintan las fotos.</td></tr>
+    <tr><td class="k"><code>nav-offset.mjs</code></td><td>Que los anclajes no queden tapados por la barra fija.</td></tr>
+    <tr><td class="k"><code>menu-check.mjs</code>, <code>slider-check.mjs</code></td><td>Menú móvil y pestañas de caminos con teclado.</td></tr>
+    <tr><td class="k"><code>build-logo-row.mjs</code></td><td>Genera el logotipo horizontal de la barra a partir de los originales.</td></tr>
+  </table>
+</section>
+
+<!-- ================================================= 6 -->
+<section class="chapter">
+  <h2><span class="num">Capítulo 06</span>Configuración externa</h2>
+  <p>
+    Lo siguiente vive fuera del código. Anótalo si cambia de manos el proyecto.
+  </p>
+
+  <h3>Sanity</h3>
+  <table>
+    <tr><th style="width: 32%">Ajuste</th><th>Valor o dónde</th></tr>
+    <tr><td class="k">Proyecto</td><td><code>osagmjbj</code>, dataset <code>production</code> (público).</td></tr>
+    <tr><td class="k">Administración</td><td>sanity.io/manage, proyecto Hampi Sanctuary.</td></tr>
+    <tr><td class="k">CORS</td><td>Deben estar permitidos <code>http://localhost:3000</code> y el dominio de producción (con credenciales). Sin esto el Studio no inicia sesión.</td></tr>
+    <tr><td class="k">Webhook</td><td>Manage → API → Webhooks. Dispara el Deploy Hook de Vercel cuando se publica un documento.</td></tr>
+  </table>
+  <h4>Filtro del webhook</h4>
+  <p>Debe cubrir los 11 documentos. Se puede dejar vacío o usar:</p>
+  <pre><code>_type in ["sectionHero","sectionLife","sectionWhy","sectionDocumentary",
+"sectionEveryday","sectionPathways","sectionFaq","sectionPeople",
+"sectionClosing","settingsSite","settingsPages"]</code></pre>
+  <p>
+    Si se agrega un documento nuevo al Studio, hay que añadir su tipo al filtro (o quitar el filtro).
+  </p>
+
+  <h3>Vercel</h3>
+  <table>
+    <tr><th style="width: 32%">Ajuste</th><th>Valor o dónde</th></tr>
+    <tr><td class="k">Repositorio</td><td>GitHub <code>pietrotor/hampi-sanctuary</code>, rama <code>main</code>. Cada push a <code>main</code> despliega a producción.</td></tr>
+    <tr><td class="k">Deploy Hook</td><td>Settings → Git → Deploy Hooks. Nombre <code>sanity-publish</code>, rama <code>main</code>. La URL es secreta y se pega solo en el webhook de Sanity.</td></tr>
+    <tr><td class="k">Variables</td><td>Settings → Environment Variables. Conviene definir <code>NEXT_PUBLIC_SITE_URL</code> con el dominio final.</td></tr>
+    <tr><td class="k">Dominio</td><td>Settings → Domains. Al conectarlo, actualiza <code>NEXT_PUBLIC_SITE_URL</code> y vuelve a desplegar.</td></tr>
+  </table>
+
+  <h3>Flujo de trabajo del código</h3>
+  <ol>
+    <li>Cambia el código en una rama o directamente en <code>main</code>.</li>
+    <li>Ejecuta <code>pnpm lint</code> y <code>pnpm build</code> en local.</li>
+    <li>Haz commit y push. Vercel despliega solo.</li>
+    <li>Revisa el deploy en Vercel → Deployments.</li>
+  </ol>
+  <div class="note">
+    <span class="t">Los JSON de contenido</span>
+    <p>
+      Los archivos de <code>src/content/</code> se reescriben en cada build con lo publicado en
+      Sanity. Si trabajas en local, ejecuta <code>pnpm sync:content</code> y verás cambios en esos
+      JSON; es normal. Puedes subirlos en el siguiente commit para que el respaldo esté al día.
+    </p>
+  </div>
+
+  <h3>Entradas ocultas del Studio</h3>
+  <p>
+    Algunos datos no se muestran al editor a propósito: el movimiento (<code>drift</code>) de cada
+    foto del carrusel, que se asigna por rotación, y los enlaces internos (<code>href</code>) del
+    menú, que dependen de las secciones de la página.
+  </p>
+</section>
+
+<!-- ================================================= 7 -->
+<section class="chapter flow-on">
+  <h2><span class="num">Capítulo 07</span>Solución de problemas</h2>
+
+  <table>
+    <tr><th style="width: 34%">Síntoma</th><th>Causa probable y qué hacer</th></tr>
+    <tr>
+      <td class="k">Publiqué y no se ve el cambio</td>
+      <td>
+        1) Recarga con Ctrl+F5. 2) En Vercel → Deployments, mira si hay un deploy nuevo tras el
+        cambio. 3) Si no lo hay, el webhook no se disparó: en Sanity → API → Webhooks revisa las
+        entregas y el filtro. 4) Mientras tanto, se puede forzar con Redeploy en Vercel.
+      </td>
+    </tr>
+    <tr>
+      <td class="k">El Studio no deja iniciar sesión</td>
+      <td>Falta el origen en CORS de Sanity (el dominio o <code>localhost:3000</code>), o la cuenta no fue invitada al proyecto.</td>
+    </tr>
+    <tr>
+      <td class="k">No puedo publicar</td>
+      <td>Hay un campo obligatorio vacío: foto sin imagen, descripción de menos de 8 caracteres, o el carrusel con menos de 3 fotos. El Studio marca el campo en rojo.</td>
+    </tr>
+    <tr>
+      <td class="k">Una foto se ve mal recortada</td>
+      <td>Mueve el círculo de enfoque en esa foto y publica.</td>
+    </tr>
+    <tr>
+      <td class="k">El build falla en Vercel</td>
+      <td>La sincronización nunca debería romperlo (usa el respaldo). Abre el log del deploy: lo más común es un error de TypeScript o de lint en un cambio de código reciente.</td>
+    </tr>
+    <tr>
+      <td class="k">Las fotos tardan en cargar</td>
+      <td>Revisa que las nuevas no sean excesivas. Se sirven en WebP optimizado, pero una foto muy grande de origen tarda en procesarse la primera vez. <code>node scripts/image-weight.mjs</code> mide lo que descarga cada pantalla.</td>
+    </tr>
+    <tr>
+      <td class="k">Aparece un cambio que no hice</td>
+      <td>Pudo hacerlo otra persona con acceso. Mira el historial del documento (icono del reloj) para ver quién y cuándo, y vuelve a la versión anterior.</td>
+    </tr>
+    <tr>
+      <td class="k">Un tipo nuevo no sincroniza</td>
+      <td>Falta mapearlo en <code>scripts/sync-content.mjs</code> y añadirlo al filtro del webhook.</td>
+    </tr>
+  </table>
+</section>
+
+<!-- ================================================= 8 -->
+<section class="chapter flow-on">
+  <h2><span class="num">Capítulo 08</span>Límites y próximos pasos</h2>
+
+  <h3>Lo que aún no se edita desde el Studio</h3>
+  <p>
+    Estos elementos viven en el código. Cambiarlos requiere un desarrollador:
+  </p>
+  <ul>
+    <li>Textos de interfaz: «Skip to content», «Frequently asked questions», «Watch video» y el texto de la página 404.</li>
+    <li>Palabras clave de SEO en <code>layout.tsx</code>.</li>
+    <li>Logotipos, icono del navegador e imágenes para compartir en redes (<code>opengraph-image.jpg</code>).</li>
+    <li>El número de tarjetas, caminos y perfiles, que lo fija el diseño.</li>
+    <li>El idioma: el sitio es solo en inglés.</li>
+  </ul>
+
+  <h3>Posibles mejoras</h3>
+  <ul>
+    <li>Mover al Studio los textos de interfaz y las palabras clave de SEO.</li>
+    <li>Publicar la página <code>/conversation</code> cuando exista su contenido real.</li>
+    <li>Añadir una vista previa de borradores antes de publicar.</li>
+    <li>Pasar a la versión 6 de Sanity cuando el proyecto use React 19.3 o superior.</li>
+  </ul>
+
+  <h3>Historial del cambio a Sanity</h3>
+  <p>
+    Antes los textos vivían en <code>src/lib/copy.ts</code> y las fotos en <code>src/lib/media.ts</code>.
+    Ahora esos archivos solo leen los JSON generados, con las mismas exportaciones de antes, de modo que
+    ningún componente tuvo que cambiar. La rotación aleatoria de historias de la portada se
+    sustituyó por el carrusel ordenado que gestiona el cliente.
+  </p>
+</section>
+
+</body>
+</html>
