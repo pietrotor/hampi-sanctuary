@@ -4,20 +4,24 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "next build --webpack",
+    "build": "node --env-file-if-exists=.env.local scripts/sync-content.mjs && next build --webpack",
     "start": "next start",
     "lint": "eslint",
     "shots": "node scripts/shoot.mjs",
     "audit": "node scripts/audit.mjs",
-    "hero-check": "node scripts/hero-rotation.mjs",
     "slider-check": "node scripts/slider-check.mjs",
-    "menu-check": "node scripts/menu-check.mjs"
+    "menu-check": "node scripts/menu-check.mjs",
+    "sync:content": "node --env-file-if-exists=.env.local scripts/sync-content.mjs"
   },
   "dependencies": {
+    "@sanity/icons": "^3.7.4",
     "embla-carousel-react": "^8.6.0",
     "next": "16.3.5",
+    "next-sanity": "^13",
     "react": "19.2.8",
     "react-dom": "19.2.8",
+    "sanity": "^5.31.2",
+    "styled-components": "^6",
     "swiper": "^14.4.0"
   },
   "devDependencies": {

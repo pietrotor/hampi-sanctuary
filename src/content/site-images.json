@@ -1,0 +1,260 @@
+{
+  "hero": [
+    {
+      "drift": {
+        "x": "0%",
+        "y": "2.4%"
+      },
+      "src": "https://cdn.sanity.io/images/osagmjbj/production/ff8bfedf7c08737519ef51c340e8b5af02da6420-3384x1860.webp?w=2400&h=1319&fit=max&fm=webp&q=85",
+      "alt": "The sanctuary buildings and gardens beneath the mountains",
+      "width": 2400,
+      "height": 1319,
+      "position": "50% 40%"
+    },
+    {
+      "drift": {
+        "x": "0%",
+        "y": "-2.2%"
+      },
+      "src": "https://cdn.sanity.io/images/osagmjbj/production/974896e993d8283da4bae3753e23470624b1c72f-3362x1870.webp?w=2400&h=1335&fit=max&fm=webp&q=85",
+      "alt": "Trumpet flowers framing a doorway into the sanctuary",
+      "width": 2400,
+      "height": 1335,
+      "position": "50% 62%"
+    },
+    {
+      "drift": {
+        "x": "0%",
+        "y": "2%"
+      },
+      "src": "https://cdn.sanity.io/images/osagmjbj/production/21386911df599bc4afd8f1b3af7b8753d7ee963e-3072x2048.webp?w=2400&h=1600&fit=max&fm=webp&q=85",
+      "alt": "Andrea running with the dogs through the sunlit gardens",
+      "width": 2400,
+      "height": 1600,
+      "position": "50% 42%"
+    },
+    {
+      "drift": {
+        "x": "-2.2%",
+        "y": "-2%"
+      },
+      "src": "https://cdn.sanity.io/images/osagmjbj/production/5198ad6fd4affaf73c1e5d39119ed9890f7703d2-3358x1874.webp?w=2400&h=1339&fit=max&fm=webp&q=85",
+      "alt": "Lavender and cacti around the adobe oven in the afternoon light",
+      "width": 2400,
+      "height": 1339,
+      "position": "28% 70%"
+    },
+    {
+      "drift": {
+        "x": "-2.2%",
+        "y": "1.5%"
+      },
+      "src": "https://cdn.sanity.io/images/osagmjbj/production/45ca346263db1183f586290510b429fd28601870-3352x1878.webp?w=2400&h=1345&fit=max&fm=webp&q=85",
+      "alt": "A San Pedro cactus in white bloom",
+      "width": 2400,
+      "height": 1345,
+      "position": "34% 42%"
+    },
+    {
+      "drift": {
+        "x": "0%",
+        "y": "-2%"
+      },
+      "src": "https://cdn.sanity.io/images/osagmjbj/production/ae73872233fb36a9a634cdc1e313377c9edd24c3-3304x1506.webp?w=2400&h=1094&fit=max&fm=webp&q=85",
+      "alt": "A quiet pond edged with reeds and wooden platforms",
+      "width": 2400,
+      "height": 1094,
+      "position": "50% 58%"
+    },
+    {
+      "drift": {
+        "x": "-2%",
+        "y": "-2.2%"
+      },
+      "src": "https://cdn.sanity.io/images/osagmjbj/production/c32e699f117cc65e9771b04e85e93e636b0ae73e-3404x1848.webp?w=2400&h=1303&fit=max&fm=webp&q=85",
+      "alt": "Yellow water lilies opening on the natural pond",
+      "width": 2400,
+      "height": 1303,
+      "position": "32% 68%"
+    },
+    {
+      "drift": {
+        "x": "2.2%",
+        "y": "2%"
+      },
+      "src": "https://cdn.sanity.io/images/osagmjbj/production/6a145b99d4b773ba1864477fcd511b7a119cb8f5-3368x1868.webp?w=2400&h=1331&fit=max&fm=webp&q=85",
+      "alt": "A hand lighting palo santo over a row of candles",
+      "width": 2400,
+      "height": 1331,
+      "position": "58% 36%"
+    },
+    {
+      "drift": {
+        "x": "2.2%",
+        "y": "1.2%"
+      },
+      "src": "https://cdn.sanity.io/images/osagmjbj/production/037756fd9ab9da472de70620813eeebbda523e07-3376x1864.webp?w=2400&h=1325&fit=max&fm=webp&q=85",
+      "alt": "A guest sitting quietly beside a drum and a bunch of lavender",
+      "width": 2400,
+      "height": 1325,
+      "position": "68% 42%"
+    },
+    {
+      "drift": {
+        "x": "2.4%",
+        "y": "0%"
+      },
+      "src": "https://cdn.sanity.io/images/osagmjbj/production/4a26c9526b10a30af751c4c80be8e32f14aef6b6-3648x2048.webp?w=2400&h=1347&fit=max&fm=webp&q=85",
+      "alt": "A community circle sharing in the garden, framed by lavender",
+      "width": 2400,
+      "height": 1347,
+      "position": "70% 48%"
+    },
+    {
+      "drift": {
+        "x": "0%",
+        "y": "-2%"
+      },
+      "src": "https://cdn.sanity.io/images/osagmjbj/production/33c49d6d80dc3c55bae6e314c5d7efe0186bcd36-3072x2048.webp?w=2400&h=1600&fit=max&fm=webp&q=85",
+      "alt": "Candles and a resting figure during an integration gathering",
+      "width": 2400,
+      "height": 1600,
+      "position": "46% 62%"
+    },
+    {
+      "drift": {
+        "x": "0%",
+        "y": "2%"
+      },
+      "src": "https://cdn.sanity.io/images/osagmjbj/production/7e7f8c7bb3774be408e17e3ffdd1f75bf1e6d39d-3648x2048.webp?w=2400&h=1347&fit=max&fm=webp&q=85",
+      "alt": "A quiet altar of fruit and flowers around a seated figure",
+      "width": 2400,
+      "height": 1347,
+      "position": "50% 48%"
+    },
+    {
+      "drift": {
+        "x": "0%",
+        "y": "-1.8%"
+      },
+      "src": "https://cdn.sanity.io/images/osagmjbj/production/1a299a3761ccd0658ca5bef7437f7d5ce897269b-3386x1858.webp?w=2400&h=1317&fit=max&fm=webp&q=85",
+      "alt": "Friends gathered around a bonfire at night",
+      "width": 2400,
+      "height": 1317,
+      "position": "50% 48%"
+    },
+    {
+      "drift": {
+        "x": "0%",
+        "y": "2.4%"
+      },
+      "src": "https://cdn.sanity.io/images/osagmjbj/production/b72bf2ef6814655646677709b5d2f6fcedb313af-3840x2177.webp?w=2400&h=1361&fit=max&fm=webp&q=85",
+      "alt": "Two people standing in the spray of a waterfall",
+      "width": 2400,
+      "height": 1361,
+      "position": "50% 40%"
+    }
+  ],
+  "life": {
+    "src": "https://cdn.sanity.io/images/osagmjbj/production/c3d573ed62ab4c9713f50bf694dfee46a3587c50-1086x1448.png?fm=webp&q=85",
+    "alt": "A person resting on the lawn in the garden, with mountains behind",
+    "width": 1086,
+    "height": 1448,
+    "position": "50% 50%"
+  },
+  "why": {
+    "src": "https://cdn.sanity.io/images/osagmjbj/production/98a899e25cc40d6a45b0d5511f51d2150acaac88-941x1672.png?fm=webp&q=85",
+    "alt": "Two people moving on the lawn, one bending forward and one balancing on a trampoline",
+    "width": 941,
+    "height": 1672,
+    "position": "50% 46%"
+  },
+  "documentary": {
+    "src": "https://cdn.sanity.io/images/osagmjbj/production/fbaa59aee747d2c549c73ae2ecc5141112b742a1-2400x1347.webp?fm=webp&q=85",
+    "alt": "A community conversation in the garden framed by lavender",
+    "width": 2400,
+    "height": 1347,
+    "position": "50% 48%"
+  },
+  "plantMedicine": {
+    "src": "https://cdn.sanity.io/images/osagmjbj/production/878791f461200a2bd81409cc269e11454094a730-1680x936.png?fm=webp&q=85",
+    "alt": "A person drinking beside a lit candle",
+    "width": 1680,
+    "height": 936,
+    "position": "50% 50%"
+  },
+  "people": {
+    "src": "https://cdn.sanity.io/images/osagmjbj/production/f6bd5e5d0f88fe1230f17c2fe3c4cf89db3a09dc-1086x1448.webp?fm=webp&q=85",
+    "alt": "Daniel and Andrea together in the garden at Hampi Sanctuary",
+    "width": 1086,
+    "height": 1448,
+    "position": "50% 42%"
+  },
+  "pathways": [
+    {
+      "src": "https://cdn.sanity.io/images/osagmjbj/production/027d75fde6571eaa769cf25c634834c63bab5107-1760x1320.webp?fm=webp&q=85",
+      "alt": "Working from a chair in the garden at Hampi Sanctuary",
+      "width": 1760,
+      "height": 1320,
+      "position": "50% 42%"
+    },
+    {
+      "src": "https://cdn.sanity.io/images/osagmjbj/production/5d7da045e209b30bd212f2ea838831336371deee-1692x930.png?fm=webp&q=85",
+      "alt": "A woman resting among yellow water lilies in the pond",
+      "width": 1692,
+      "height": 930,
+      "position": "50% 50%"
+    },
+    {
+      "src": "https://cdn.sanity.io/images/osagmjbj/production/be4abbe9fb73dabd03b1a2d820ff6cce25b0fee5-1688x932.png?fm=webp&q=85",
+      "alt": "A person carrying freshly cut plants through the garden",
+      "width": 1688,
+      "height": 932,
+      "position": "50% 50%"
+    }
+  ],
+  "everyday": [
+    {
+      "src": "https://cdn.sanity.io/images/osagmjbj/production/10bbe0bd8d96b438e471a78ca6b7e8e398a631c1-2432x3648.jpg?w=1600&h=2400&fit=max&fm=webp&q=85",
+      "alt": "A fresh bowl of beans, avocado, tomato and seeds",
+      "width": 1600,
+      "height": 2400,
+      "position": "50% 48%"
+    },
+    {
+      "src": "https://cdn.sanity.io/images/osagmjbj/production/b48d5ec1cbf185b8eb1a29fa7ea53ae9a7f95b13-1024x1536.png?fm=webp&q=85",
+      "alt": "A guided meditation practice at Hampi Sanctuary",
+      "width": 1024,
+      "height": 1536,
+      "position": "50% 58%"
+    },
+    {
+      "src": "https://cdn.sanity.io/images/osagmjbj/production/9b6ac4688c7393b0929cb29c7fd51fd1e3e191ef-1684x934.png?fm=webp&q=85",
+      "alt": "Friends sitting together among the gardens and cacti",
+      "width": 1684,
+      "height": 934,
+      "position": "50% 48%"
+    },
+    {
+      "src": "https://cdn.sanity.io/images/osagmjbj/production/16af0cfb5647050a04a85df053a034755151d73c-1673x940.png?fm=webp&q=85",
+      "alt": "A guest emerging from cold water in the natural pond",
+      "width": 1673,
+      "height": 940,
+      "position": "50% 48%"
+    },
+    {
+      "src": "https://cdn.sanity.io/images/osagmjbj/production/832da7f01a55128a432e13af8124ebdfab80445c-1448x1086.png?fm=webp&q=85",
+      "alt": "Friends smiling together after swimming at Hampi Sanctuary",
+      "width": 1448,
+      "height": 1086,
+      "position": "50% 48%"
+    },
+    {
+      "src": "https://cdn.sanity.io/images/osagmjbj/production/dccabfa985c9c2c7ca3156e0d1a1c1580b66eb56-1677x938.png?fm=webp&q=85",
+      "alt": "A quiet moment of reflection and personal support",
+      "width": 1677,
+      "height": 938,
+      "position": "50% 48%"
+    }
+  ]
+}
